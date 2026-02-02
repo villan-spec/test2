@@ -1,0 +1,5 @@
+{
+  "name": "QuantForge Backtester",
+  "description": "Institutional-grade cryptocurrency backtesting platform featuring custom strategy sandboxes, interactive equity charts, and advanced risk metrics.",
+  "requestFramePermissions": []
+}
